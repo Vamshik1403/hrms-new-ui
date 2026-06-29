@@ -1,1 +1,0 @@
-ALTER TABLE "ManageEmployee" ADD COLUMN IF NOT EXISTS "pwaShowLeaveBalance" BOOLEAN NOT NULL DEFAULT true;
